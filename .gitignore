@@ -1,0 +1,6 @@
+__pycache__/
+libs/
+downloader/
+settings.json*
+accounts.json*
+LongPlayer.exe
